@@ -1,4 +1,4 @@
-# al-maymun-islamic-institute# 🕌 Al-Maymun Islamic Institute Website
+# 🕌 Al-Maymun Islamic Institute Website
 
 A professional and responsive educational website developed for **Al-Maymun Islamic Institute (معهد الميمون الإسلامي)**.
 
