@@ -1,0 +1,4844 @@
+/*==================================================
+  AL-MAYMUN ISLAMIC INSTITUTE
+  MAIN STYLESHEET
+  Version: 1.0
+==================================================*/
+
+
+/*==================================================
+  SECTION 1 : VARIABLES
+==================================================*/
+
+:root{
+
+    --primary-color:#0F5132;
+    --primary-light:#19764A;
+
+    --secondary-color:#D4AF37;
+
+    --white:#FFFFFF;
+    --black:#222222;
+
+    --light:#F8F9FA;
+    --light-gray:#EEEEEE;
+    --gray:#777777;
+
+    --shadow:0 8px 20px rgba(0,0,0,.08);
+
+    --radius:12px;
+
+    --transition:.35s ease;
+
+    --container-width:1200px;
+
+}
+
+
+/*==================================================
+  SECTION 2 : RESET
+==================================================*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+
+    background:var(--white);
+
+    color:var(--black);
+
+    line-height:1.7;
+
+    overflow-x:hidden;
+
+}
+
+
+/*==================================================
+  SECTION 3 : GLOBAL ELEMENTS
+==================================================*/
+
+img{
+
+    display:block;
+
+    max-width:100%;
+
+    height:auto;
+
+}
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+}
+
+input,
+textarea,
+select{
+
+    font-family:inherit;
+
+    outline:none;
+
+}
+
+
+/*==================================================
+  SECTION 4 : TYPOGRAPHY
+==================================================*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    color:var(--black);
+
+    font-weight:700;
+
+    line-height:1.3;
+
+}
+
+p{
+
+    font-size:17px;
+
+    color:#555;
+
+    line-height:1.8;
+
+}
+
+.arabic{
+
+    direction:rtl;
+
+    text-align:right;
+
+    font-weight:600;
+
+}
+
+
+/*==================================================
+  SECTION 5 : CONTAINER
+==================================================*/
+
+.container{
+
+    width:90%;
+
+    max-width:var(--container-width);
+
+    margin:auto;
+
+}
+
+
+/*==================================================
+  SECTION 6 : SECTION SPACING
+==================================================*/
+
+section{
+
+    padding:90px 0;
+
+}
+
+
+/*==================================================
+  SECTION 7 : REUSABLE BUTTONS
+==================================================*/
+
+.btn{
+
+    display:inline-block;
+
+    padding:14px 32px;
+
+    border-radius:var(--radius);
+
+    transition:var(--transition);
+
+    font-weight:600;
+
+}
+
+.btn-primary{
+
+    background:var(--secondary-color);
+
+    color:var(--black);
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:var(--shadow);
+
+}
+
+.btn-outline{
+
+    border:2px solid var(--white);
+
+    color:var(--white);
+
+}
+
+.btn-outline:hover{
+
+    background:var(--white);
+
+    color:var(--primary-color);
+
+}
+
+
+/*==================================================
+  SECTION 8 : CARD
+==================================================*/
+
+.card{
+
+    background:var(--white);
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    padding:30px;
+
+    transition:var(--transition);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+/*==================================================
+  SECTION 9 : UTILITIES
+==================================================*/
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.text-white{
+
+    color:var(--white);
+
+}
+
+.bg-primary{
+
+    background:var(--primary-color);
+
+}
+
+.bg-light{
+
+    background:var(--light);
+
+}
+
+.mt-1{
+
+    margin-top:10px;
+
+}
+
+.mt-2{
+
+    margin-top:20px;
+
+}
+
+.mt-3{
+
+    margin-top:30px;
+
+}
+
+.mt-4{
+
+    margin-top:40px;
+
+}
+
+.mt-5{
+
+    margin-top:50px;
+
+}
+
+
+/*==================================================
+  SECTION 10 : RESPONSIVE FOUNDATION
+==================================================*/
+
+@media(max-width:992px){
+
+    section{
+
+        padding:70px 0;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    body{
+
+        font-size:15px;
+
+    }
+
+    h1{
+
+        font-size:34px;
+
+    }
+
+    h2{
+
+        font-size:28px;
+
+    }
+
+    h3{
+
+        font-size:22px;
+
+    }
+
+    p{
+
+        font-size:16px;
+
+    }
+
+    section{
+
+        padding:60px 0;
+
+    }
+
+}
+
+
+/*==================================================
+  SECTION 11 : TOP BAR
+==================================================*/
+
+.top-bar{
+
+    background:var(--primary-color);
+
+    color:var(--white);
+
+    font-size:14px;
+
+}
+
+.top-bar .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:10px 0;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+}
+
+.top-left,
+.top-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+
+/*==================================================
+  SECTION 12 : HEADER
+==================================================*/
+
+header{
+
+    width:100%;
+
+    background:var(--white);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+
+}
+
+
+/*==================================================
+  SECTION 13 : NAVIGATION
+==================================================*/
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 0;
+
+}
+
+
+/*==================================================
+  LOGO
+==================================================*/
+
+.logo-section{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.nav-logo{
+
+    width:60px;
+
+    height:auto;
+
+}
+
+.logo-text h2{
+
+    color:var(--primary-color);
+
+    font-size:24px;
+
+    margin-bottom:2px;
+
+}
+
+.logo-text p{
+
+    color:var(--gray);
+
+    font-size:13px;
+
+}
+
+
+/*==================================================
+  NAVIGATION LINKS
+==================================================*/
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:28px;
+
+}
+
+.nav-links li{
+
+    position:relative;
+
+}
+
+.nav-links a{
+
+    color:var(--black);
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+.nav-links a:hover{
+
+    color:var(--primary-color);
+
+}
+
+
+/*==================================================
+  NAVIGATION ANIMATION
+==================================================*/
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--secondary-color);
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+
+/*==================================================
+  REGISTER BUTTON
+==================================================*/
+
+.register-btn{
+
+    background:var(--secondary-color);
+
+    color:var(--black);
+
+    padding:12px 24px;
+
+    border-radius:var(--radius);
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+.register-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:var(--shadow);
+
+}
+
+
+/*==================================================
+  MOBILE MENU BUTTON
+==================================================*/
+
+.menu-toggle{
+
+    display:none;
+
+    font-size:32px;
+
+    font-weight:bold;
+
+    color:var(--primary-color);
+
+    cursor:pointer;
+
+}
+
+
+/*==================================================
+  TABLET
+==================================================*/
+
+@media(max-width:992px){
+
+    .navbar{
+
+        flex-wrap:wrap;
+
+        gap:20px;
+
+    }
+
+    .nav-links{
+
+        gap:18px;
+
+        flex-wrap:wrap;
+
+    }
+
+}
+
+
+/*==================================================
+  MOBILE
+==================================================*/
+
+@media(max-width:768px){
+
+    .top-bar .container{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .navbar{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:20px;
+
+    }
+
+    .menu-toggle{
+
+        display:block;
+
+    }
+
+    .nav-links{
+
+        width:100%;
+
+        display:flex;
+
+        flex-direction:column;
+
+        gap:16px;
+
+    }
+
+    .nav-links li{
+
+        width:100%;
+
+    }
+
+    .nav-links a{
+
+        display:block;
+
+        padding:10px 0;
+
+        border-bottom:1px solid #eeeeee;
+
+    }
+
+    .register-btn{
+
+        width:100%;
+
+        text-align:center;
+
+        margin-top:10px;
+
+    }
+
+    .logo-text h2{
+
+        font-size:22px;
+
+    }
+
+}
+
+/*==================================================
+  SECTION 14 : HERO SECTION
+==================================================*/
+
+.hero{
+
+    background:linear-gradient(135deg,var(--primary-color),var(--primary-light));
+
+    color:var(--white);
+
+    min-height:90vh;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.hero .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:60px;
+
+}
+
+.hero-left{
+
+    flex:1;
+
+}
+
+.hero-right{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.hero-right img{
+
+    width:280px;
+
+    max-width:100%;
+
+}
+
+/*==================================================
+  HERO TEXT
+==================================================*/
+
+.hero-subtitle{
+
+    color:var(--secondary-color);
+
+    font-size:20px;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+}
+
+.hero-arabic{
+
+    color:var(--white);
+
+    font-size:52px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+    line-height:1.4;
+
+}
+
+.hero-title{
+
+    color:var(--white);
+
+    font-size:48px;
+
+    margin-bottom:20px;
+
+}
+
+.hero-description{
+
+    color:#E8E8E8;
+
+    font-size:18px;
+
+    max-width:600px;
+
+    margin-bottom:35px;
+
+}
+
+/*==================================================
+  HERO BUTTONS
+==================================================*/
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+/*==================================================
+  HERO RESPONSIVE
+==================================================*/
+
+@media(max-width:992px){
+
+    .hero{
+
+        min-height:auto;
+
+        padding:80px 0;
+
+    }
+
+    .hero .container{
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+
+    }
+
+    .hero-description{
+
+        margin:0 auto 35px;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero{
+
+        padding:60px 0;
+
+    }
+
+    .hero-arabic{
+
+        font-size:34px;
+
+    }
+
+    .hero-title{
+
+        font-size:30px;
+
+    }
+
+    .hero-subtitle{
+
+        font-size:18px;
+
+    }
+
+    .hero-description{
+
+        font-size:16px;
+
+    }
+
+    .hero-right img{
+
+        width:180px;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+    .hero-buttons .btn{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+}
+
+/*==================================================
+  SECTION 15 : ABOUT
+==================================================*/
+
+.about{
+
+    background:var(--light);
+
+}
+
+.about .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:70px;
+
+}
+
+/*==============================
+  LEFT SIDE
+==============================*/
+
+.about-left{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.about-logo{
+
+    width:140px;
+
+    margin-bottom:25px;
+
+}
+
+/*==============================
+  ADDRESS CARD
+==============================*/
+
+.address-card{
+
+    width:100%;
+
+    max-width:280px;
+
+    background:var(--white);
+
+    padding:25px;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    border-top:5px solid var(--secondary-color);
+
+}
+
+.address-card h3{
+
+    color:var(--primary-color);
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    font-size:22px;
+
+}
+
+.address-card p{
+
+    font-size:15px;
+
+    margin-bottom:15px;
+
+    color:#555;
+
+    overflow-wrap:anywhere;
+
+    word-break:break-word;
+
+}
+
+.address-card strong{
+
+    color:var(--primary-color);
+
+}
+
+/*==============================
+  RIGHT SIDE
+==============================*/
+
+.about-right{
+
+    flex:2;
+
+}
+
+.about-small-title{
+
+    color:var(--secondary-color);
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+}
+
+.about-title{
+
+    font-size:42px;
+
+    color:var(--primary-color);
+
+    margin-bottom:25px;
+
+}
+
+.about-description{
+
+    margin-bottom:20px;
+
+}
+
+.about-features{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin:35px 0;
+
+}
+
+.feature-box{
+
+    background:var(--white);
+
+    padding:18px;
+
+    border-radius:10px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.05);
+
+    border-left:4px solid var(--secondary-color);
+
+    font-weight:600;
+
+}
+
+.about-buttons{
+
+    margin-top:20px;
+
+}
+
+/*==============================
+  RESPONSIVE
+==============================*/
+
+@media(max-width:992px){
+
+    .about .container{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .about-features{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .about-title{
+
+        font-size:30px;
+
+    }
+
+    .about-logo{
+
+        width:110px;
+
+    }
+
+    .address-card{
+
+        max-width:100%;
+
+    }
+
+}
+
+/*==================================================
+  SECTION 16 : PROGRAMS
+==================================================*/
+
+.programs{
+
+    background:#ffffff;
+
+}
+
+.programs-header{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.programs-header p{
+
+    color:var(--secondary-color);
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    margin-bottom:12px;
+
+}
+
+.programs-header h2{
+
+    color:var(--primary-color);
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.programs-header span{
+
+    display:block;
+
+    font-size:22px;
+
+    color:#555;
+
+    margin-top:8px;
+
+}
+
+.programs-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.program-card{
+
+    background:var(--white);
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    padding:35px 30px;
+
+    transition:var(--transition);
+
+    border-top:5px solid var(--primary-color);
+
+}
+
+.program-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.program-icon{
+
+    width:70px;
+
+    height:70px;
+
+    background:var(--light);
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    font-size:28px;
+
+    color:var(--primary-color);
+
+}
+
+.program-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:10px;
+
+    font-size:24px;
+
+}
+
+.program-card h4{
+
+    color:var(--secondary-color);
+
+    margin-bottom:15px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.program-card p{
+
+    margin-bottom:25px;
+
+    color:#555;
+
+}
+
+.program-card a{
+
+    color:var(--primary-color);
+
+    font-weight:700;
+
+    transition:var(--transition);
+
+}
+
+.program-card a:hover{
+
+    color:var(--secondary-color);
+
+}
+
+/*==============================
+  RESPONSIVE
+==============================*/
+
+@media(max-width:992px){
+
+    .programs-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .programs-header h2{
+
+        font-size:30px;
+
+    }
+
+    .programs-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/*==================================================
+  SECTION 17 : WHY CHOOSE US
+==================================================*/
+
+.why-choose{
+
+    background:var(--light);
+
+}
+
+.why-header{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.why-header p{
+
+    color:var(--secondary-color);
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    margin-bottom:10px;
+
+}
+
+.why-header h2{
+
+    color:var(--primary-color);
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.why-header span{
+
+    display:block;
+
+    color:#666;
+
+    font-size:22px;
+
+}
+
+.why-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.why-card{
+
+    background:white;
+
+    padding:35px 25px;
+
+    border-radius:var(--radius);
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+
+}
+
+.why-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.why-icon{
+
+    width:70px;
+
+    height:70px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+    border-radius:50%;
+
+    background:var(--primary-color);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+.why-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:15px;
+
+}
+
+.why-card p{
+
+    font-size:16px;
+
+}
+
+/*==============================
+  RESPONSIVE
+==============================*/
+
+@media(max-width:992px){
+
+    .why-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .why-header h2{
+
+        font-size:30px;
+
+    }
+
+    .why-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/*==================================================
+  SECTION 18 : STATISTICS
+==================================================*/
+/*==================================================
+  SECTION 18 : ADMISSIONS
+==================================================*/
+
+.admission{
+
+    background:linear-gradient(135deg,var(--primary-color),var(--primary-light));
+
+    color:var(--white);
+
+}
+
+.admission .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:50px;
+
+}
+
+.admission-left{
+
+    flex:2;
+
+}
+
+.admission-left h2{
+
+    color:var(--white);
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.admission-left h3{
+
+    color:var(--secondary-color);
+
+    font-size:24px;
+
+    margin-bottom:20px;
+
+}
+
+.admission-left p{
+
+    color:#f2f2f2;
+
+    margin-bottom:30px;
+
+    max-width:700px;
+
+}
+
+.admission-right{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.admission-card{
+
+    background:white;
+
+    color:var(--black);
+
+    padding:35px;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    width:100%;
+
+    max-width:320px;
+
+}
+
+.admission-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:20px;
+
+    text-align:center;
+
+}
+
+.admission-card ul{
+
+    margin-bottom:25px;
+
+}
+
+.admission-card li{
+
+    margin-bottom:15px;
+
+    padding-bottom:10px;
+
+    border-bottom:1px solid #eeeeee;
+
+}
+
+.admission-card .btn{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+/*==============================
+  RESPONSIVE
+==============================*/
+
+@media(max-width:992px){
+
+    .admission .container{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .admission-left h2{
+
+        font-size:30px;
+
+    }
+
+    .admission-left h3{
+
+        font-size:20px;
+
+    }
+
+    .admission-card{
+
+        max-width:100%;
+
+    }
+
+}
+
+<!-- CONTACT -->
+
+<section class="contact">
+
+    <div class="container">
+
+        <div class="contact-header">
+
+            <p>
+
+                Contact Us
+
+            </p>
+
+            <h2>
+
+                اتصل بنا
+
+                <span>
+
+                    Contact Al-Maymun Islamic Institute
+
+                </span>
+
+            </h2>
+
+        </div>
+
+        <div class="contact-wrapper">
+
+            <div class="contact-info">
+
+                <div class="contact-card">
+
+                    <h3>
+
+                        Address
+
+                    </h3>
+
+                    <p>
+
+                        Idi-Isakagba Street,<br>
+
+                        Iragbiji,<br>
+
+                        Osun State,<br>
+
+                        Nigeria
+
+                    </p>
+
+                </div>
+
+                <div class="contact-card">
+
+                    <h3>
+
+                        Phone
+
+                    </h3>
+
+                    <p>
+
+                        08105365544<br>
+
+                        09039456887
+
+                    </p>
+
+                </div>
+
+                <div class="contact-card">
+
+                    <h3>
+
+                        Email
+
+                    </h3>
+
+                    <p>
+
+                        almaymunislamicinstitute@gmail.com
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <form class="contact-form">
+
+                <input
+                    type="text"
+                    placeholder="Your Name">
+
+                <input
+                    type="email"
+                    placeholder="Email Address">
+
+                <textarea
+                    placeholder="Write your message..."></textarea>
+
+                <button
+                    class="btn btn-primary">
+
+                    Send Message
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+/*==================================================
+  SECTION 19 : CORE VALUES
+==================================================*/
+
+.values{
+
+    background:var(--light);
+
+}
+
+.values-header{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.values-header p{
+
+    color:var(--secondary-color);
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    margin-bottom:10px;
+
+}
+
+.values-header h2{
+
+    color:var(--primary-color);
+
+    font-size:40px;
+
+}
+
+.values-header span{
+
+    display:block;
+
+    margin-top:10px;
+
+    color:#666;
+
+    font-size:20px;
+
+}
+
+.values-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.value-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+
+    text-align:center;
+
+    border-top:5px solid var(--secondary-color);
+
+}
+
+.value-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.value-icon{
+
+    width:70px;
+
+    height:70px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+    border-radius:50%;
+
+    background:var(--primary-color);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:26px;
+
+    font-weight:bold;
+
+}
+
+.value-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:10px;
+
+    font-size:22px;
+
+}
+
+.value-card h4{
+
+    color:var(--secondary-color);
+
+    margin-bottom:18px;
+
+    font-size:17px;
+
+}
+
+.value-card p{
+
+    font-size:15px;
+
+}
+
+/*==============================
+  RESPONSIVE
+==============================*/
+
+@media(max-width:992px){
+
+    .values-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .values{
+
+        padding:55px 0;
+
+    }
+
+    .values-header h2{
+
+        font-size:28px;
+
+    }
+
+    .values-header span{
+
+        font-size:18px;
+
+    }
+
+    .values-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .value-card{
+
+        padding:25px;
+
+    }
+
+    .value-icon{
+
+        width:60px;
+
+        height:60px;
+
+        font-size:22px;
+
+    }
+
+}
+
+/*==================================================
+  SECTION 20 : CONTACT
+==================================================*/
+
+.contact{
+
+    background:#ffffff;
+
+}
+
+.contact-header{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.contact-header p{
+
+    color:var(--secondary-color);
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    margin-bottom:10px;
+
+}
+
+.contact-header h2{
+
+    color:var(--primary-color);
+
+    font-size:40px;
+
+}
+
+.contact-header span{
+
+    display:block;
+
+    margin-top:10px;
+
+    color:#666;
+
+    font-size:20px;
+
+}
+
+.contact-wrapper{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:40px;
+
+}
+
+.contact-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.contact-card{
+
+    background:var(--light);
+
+    padding:25px;
+
+    border-left:5px solid var(--secondary-color);
+
+    border-radius:10px;
+
+}
+
+.contact-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:10px;
+
+    font-size:22px;
+
+}
+
+.contact-card p{
+
+    font-size:16px;
+
+    overflow-wrap:anywhere;
+
+}
+
+.contact-form{
+
+    background:var(--light);
+
+    padding:30px;
+
+    border-radius:10px;
+
+}
+
+.contact-form input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:18px;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+}
+
+.contact-form textarea{
+
+    width:100%;
+
+    height:160px;
+
+    padding:14px;
+
+    resize:none;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+    margin-bottom:20px;
+
+}
+
+.contact-form button{
+
+    width:100%;
+
+}
+
+/*==============================
+  RESPONSIVE
+==============================*/
+
+@media(max-width:768px){
+
+    .contact{
+
+        padding:55px 0;
+
+    }
+
+    .contact-wrapper{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .contact-header h2{
+
+        font-size:28px;
+
+    }
+
+    .contact-header span{
+
+        font-size:18px;
+
+    }
+
+}
+
+/*==================================================
+  SECTION 21 : FOOTER
+==================================================*/
+
+.footer{
+
+    background:var(--primary-color);
+
+    color:var(--white);
+
+    padding:60px 0 25px;
+
+}
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 1fr;
+
+    gap:40px;
+
+    margin-bottom:40px;
+
+}
+
+.footer-logo{
+
+    width:70px;
+
+    margin-bottom:20px;
+
+}
+
+.footer-about h3{
+
+    color:var(--secondary-color);
+
+    margin-bottom:15px;
+
+    font-size:24px;
+
+}
+
+.footer-about p{
+
+    color:#EAEAEA;
+
+    font-size:15px;
+
+    line-height:1.8;
+
+}
+
+.footer-links h3{
+
+    color:var(--secondary-color);
+
+    margin-bottom:18px;
+
+    font-size:20px;
+
+}
+
+.footer-links ul{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.footer-links a{
+
+    color:#F5F5F5;
+
+    transition:var(--transition);
+
+}
+
+.footer-links a:hover{
+
+    color:var(--secondary-color);
+
+    padding-left:5px;
+
+}
+
+.footer-bottom{
+
+    border-top:1px solid rgba(255,255,255,.2);
+
+    padding-top:20px;
+
+    text-align:center;
+
+}
+
+.footer-bottom p{
+
+    color:#DDDDDD;
+
+    font-size:14px;
+
+}
+
+/*==============================
+  RESPONSIVE
+==============================*/
+
+@media(max-width:992px){
+
+    .footer-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .footer{
+
+        padding:45px 0 20px;
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .footer-logo{
+
+        margin:auto;
+
+        margin-bottom:20px;
+
+    }
+
+}
+/*==================================================
+  SECTION 19 : MISSION & VISION
+==================================================*/
+
+.mission-vision{
+
+    background:var(--light);
+
+}
+
+.mv-header{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.mv-header p{
+
+    color:var(--secondary-color);
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    margin-bottom:10px;
+
+}
+
+.mv-header h2{
+
+    color:var(--primary-color);
+
+    font-size:42px;
+
+}
+
+.mv-header span{
+
+    display:block;
+
+    margin-top:10px;
+
+    font-size:22px;
+
+    color:#666;
+
+}
+
+.mv-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:35px;
+
+}
+
+.mv-card{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    border-top:5px solid var(--secondary-color);
+
+}
+
+.mv-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:15px;
+
+    font-size:28px;
+
+}
+
+.mv-card h4{
+
+    color:var(--secondary-color);
+
+    margin-bottom:20px;
+
+    font-size:20px;
+
+}
+
+.mv-card p{
+
+    color:#555;
+
+    line-height:1.9;
+
+}
+
+@media(max-width:768px){
+
+    .mv-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .mv-header h2{
+
+        font-size:30px;
+
+    }
+
+}
+
+/*==================================================
+ 
+/*==================================================
+  SECTION 22 : FINAL UI IMPROVEMENTS
+==================================================*/
+
+/* Smooth Scrolling */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+/* Better Selection */
+
+::selection{
+
+    background:var(--secondary-color);
+
+    color:white;
+
+}
+
+/* Better Section Spacing */
+
+section{
+
+    padding:70px 0;
+
+}
+
+/* Better Buttons */
+
+.btn,
+.register-btn{
+
+    transition:.3s ease;
+
+}
+
+.btn:hover,
+.register-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* Better Cards */
+
+.program-card,
+.value-card,
+.feature-box,
+.contact-card,
+.address-card{
+
+    transition:.35s ease;
+
+}
+
+.program-card:hover,
+.value-card:hover,
+.feature-box:hover,
+.contact-card:hover,
+.address-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* Better Logo */
+
+.nav-logo{
+
+    width:55px;
+
+}
+
+.footer-logo{
+
+    width:60px;
+
+}
+
+/* Hero Logo */
+
+.hero-right img{
+
+    width:240px;
+
+}
+
+/* Better Typography */
+
+.hero-title{
+
+    line-height:1.2;
+
+}
+
+.about-title{
+
+    line-height:1.3;
+
+}
+
+/* Better Contact Inputs */
+
+.contact-form input,
+.contact-form textarea{
+
+    transition:.3s;
+
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    border:1px solid var(--secondary-color);
+
+    box-shadow:0 0 8px rgba(212,175,55,.2);
+
+}
+
+/* Footer */
+
+.footer-links a{
+
+    display:inline-block;
+
+}
+
+/*=============================================
+ TABLET
+=============================================*/
+
+@media(max-width:992px){
+
+.hero-right img{
+
+    width:190px;
+
+}
+
+.about-logo{
+
+    width:120px;
+
+}
+
+.nav-logo{
+
+    width:50px;
+
+}
+
+}
+
+/*=============================================
+ MOBILE
+=============================================*/
+
+@media(max-width:768px){
+
+section{
+
+    padding:50px 0;
+
+}
+
+/* Smaller Logo */
+
+.nav-logo{
+
+    width:42px;
+
+}
+
+.footer-logo{
+
+    width:50px;
+
+}
+
+.hero-right img{
+
+    width:150px;
+
+}
+
+.about-logo{
+
+    width:90px;
+
+}
+
+/* Smaller Titles */
+
+.hero-arabic{
+
+    font-size:28px;
+
+}
+
+.hero-title{
+
+    font-size:24px;
+
+}
+
+.hero-subtitle{
+
+    font-size:16px;
+
+}
+
+.about-title{
+
+    font-size:26px;
+
+}
+
+.programs-header h2{
+
+    font-size:26px;
+
+}
+
+.values-header h2{
+
+    font-size:26px;
+
+}
+
+.contact-header h2{
+
+    font-size:26px;
+
+}
+
+/* Smaller Paragraphs */
+
+.hero-description{
+
+    font-size:15px;
+
+}
+
+.about-description{
+
+    font-size:15px;
+
+}
+
+p{
+
+    font-size:15px;
+
+}
+
+/* Better Buttons */
+
+.btn{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+.register-btn{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+/* Better Cards */
+
+.program-card,
+.value-card,
+.contact-card,
+.address-card{
+
+    padding:22px;
+
+}
+
+}
+
+/*==================================================
+ABOUT PAGE BANNER
+==================================================*/
+
+.page-banner{
+
+    background:linear-gradient(rgba(15,81,50,.92),rgba(15,81,50,.92)),
+    url("../images/logo.png") center/180px no-repeat;
+
+    color:white;
+
+    text-align:center;
+
+    padding:90px 20px;
+
+}
+
+.page-banner h1{
+
+    font-size:42px;
+
+    color:var(--secondary-color);
+
+    margin-bottom:15px;
+
+}
+
+.page-banner h2{
+
+    font-size:38px;
+
+    margin-bottom:20px;
+
+}
+
+.page-banner p{
+
+    font-size:18px;
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.page-banner{
+
+    padding:65px 20px;
+
+    background-size:120px;
+
+}
+
+.page-banner h1{
+
+    font-size:28px;
+
+}
+
+.page-banner h2{
+
+    font-size:24px;
+
+}
+
+.page-banner p{
+
+    font-size:15px;
+
+}
+
+}
+
+/*==================================================
+ABOUT THE INSTITUTE
+==================================================*/
+
+.about-page{
+
+    background:#ffffff;
+
+}
+
+.about-page .container{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:60px;
+
+}
+
+.about-page-image{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+.about-page-image img{
+
+    width:220px;
+
+    max-width:100%;
+
+}
+
+.about-page-content{
+
+    flex:2;
+
+}
+
+.about-page-small{
+
+    color:var(--secondary-color);
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    margin-bottom:12px;
+
+}
+
+.about-page-title{
+
+    color:var(--primary-color);
+
+    font-size:38px;
+
+    margin-bottom:25px;
+
+    line-height:1.3;
+
+}
+
+.about-page-content p{
+
+    margin-bottom:18px;
+
+    text-align:justify;
+
+}
+
+.about-highlight{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin-top:35px;
+
+}
+
+.highlight-box{
+
+    background:var(--light);
+
+    padding:18px;
+
+    border-left:5px solid var(--secondary-color);
+
+    border-radius:10px;
+
+    font-weight:600;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.about-page .container{
+
+    flex-direction:column;
+
+}
+
+.about-page-title{
+
+    font-size:28px;
+
+    text-align:center;
+
+}
+
+.about-page-small{
+
+    text-align:center;
+
+}
+
+.about-page-image img{
+
+    width:140px;
+
+}
+
+.about-highlight{
+
+    grid-template-columns:1fr;
+
+}
+
+.about-page-content p{
+
+    text-align:left;
+
+}
+
+}
+
+/*==================================================
+MISSION & VISION
+==================================================*/
+
+.about-mission{
+
+    background:var(--light);
+
+}
+
+.about-mission-header{
+
+    text-align:center;
+
+    margin-bottom:55px;
+
+}
+
+.about-mission-header h2{
+
+    color:var(--primary-color);
+
+    font-size:38px;
+
+    margin-bottom:12px;
+
+}
+
+.about-mission-header p{
+
+    color:var(--secondary-color);
+
+    font-weight:700;
+
+}
+
+.about-mission-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:35px;
+
+}
+
+.mission-card{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:12px;
+
+    box-shadow:var(--shadow);
+
+    border-top:5px solid var(--primary-color);
+
+    transition:var(--transition);
+
+}
+
+.mission-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.mission-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:10px;
+
+    font-size:28px;
+
+}
+
+.mission-card h4{
+
+    color:var(--secondary-color);
+
+    margin-bottom:20px;
+
+    font-size:18px;
+
+}
+
+.mission-card p{
+
+    line-height:1.9;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.about-mission{
+
+    padding:55px 0;
+
+}
+
+.about-mission-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.about-mission-header h2{
+
+    font-size:28px;
+
+}
+
+.mission-card{
+
+    padding:28px;
+
+}
+
+.mission-card h3{
+
+    font-size:24px;
+
+}
+
+}
+
+/*==================================================
+OUR OBJECTIVES
+==================================================*/
+
+.objectives{
+
+    background:#ffffff;
+
+}
+
+.objectives-header{
+
+    text-align:center;
+
+    margin-bottom:55px;
+
+}
+
+.objectives-header p{
+
+    color:var(--secondary-color);
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    margin-bottom:10px;
+
+}
+
+.objectives-header h2{
+
+    color:var(--primary-color);
+
+    font-size:38px;
+
+}
+
+.objectives-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.objective-card{
+
+    background:var(--light);
+
+    padding:30px;
+
+    border-radius:12px;
+
+    border-top:5px solid var(--secondary-color);
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+
+}
+
+.objective-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.objective-number{
+
+    width:50px;
+
+    height:50px;
+
+    background:var(--primary-color);
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+}
+
+.objective-card h3{
+
+    color:var(--primary-color);
+
+    font-size:22px;
+
+    margin-bottom:10px;
+
+}
+
+.objective-card h4{
+
+    color:var(--secondary-color);
+
+    font-size:17px;
+
+    margin-bottom:18px;
+
+}
+
+.objective-card p{
+
+    font-size:15px;
+
+    line-height:1.8;
+
+}
+
+/* Mobile */
+
+@media(max-width:992px){
+
+.objectives-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.objectives{
+
+    padding:55px 0;
+
+}
+
+.objectives-header h2{
+
+    font-size:28px;
+
+}
+
+.objectives-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.objective-card{
+
+    padding:25px;
+
+}
+
+}
+
+/*==================================================
+WHY STUDY AT AL-MAYMUN
+==================================================*/
+
+.study{
+
+    background:var(--light);
+
+}
+
+.study-header{
+
+    text-align:center;
+
+    margin-bottom:55px;
+
+}
+
+.study-header p{
+
+    color:var(--secondary-color);
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    margin-bottom:10px;
+
+}
+
+.study-header h2{
+
+    color:var(--primary-color);
+
+    font-size:38px;
+
+}
+
+.study-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+
+}
+
+.study-card{
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:flex-start;
+
+    background:white;
+
+    padding:28px;
+
+    border-radius:12px;
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+
+}
+
+.study-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.study-icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:var(--primary-color);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    flex-shrink:0;
+
+}
+
+.study-content h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:8px;
+
+    font-size:22px;
+
+}
+
+.study-content h4{
+
+    color:var(--secondary-color);
+
+    margin-bottom:12px;
+
+    font-size:17px;
+
+}
+
+.study-content p{
+
+    font-size:15px;
+
+    line-height:1.8;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.study{
+
+    padding:55px 0;
+
+}
+
+.study-header h2{
+
+    font-size:28px;
+
+}
+
+.study-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.study-card{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    align-items:center;
+
+}
+
+}
+
+/*==================================================
+CALL TO ACTION
+==================================================*/
+
+.about-cta{
+
+    background:linear-gradient(135deg,var(--primary-color),var(--primary-light));
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.about-cta h2{
+
+    font-size:40px;
+
+    margin-bottom:15px;
+
+}
+
+.about-cta h3{
+
+    color:var(--secondary-color);
+
+    font-size:24px;
+
+    margin-bottom:25px;
+
+    font-weight:600;
+
+}
+
+.about-cta p{
+
+    max-width:700px;
+
+    margin:0 auto 35px;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+}
+
+.about-cta-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.about-cta-buttons a{
+
+    min-width:180px;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.about-cta{
+
+    padding:55px 20px;
+
+}
+
+.about-cta h2{
+
+    font-size:28px;
+
+}
+
+.about-cta h3{
+
+    font-size:20px;
+
+}
+
+.about-cta p{
+
+    font-size:15px;
+
+}
+
+.about-cta-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.about-cta-buttons a{
+
+    width:100%;
+
+    max-width:320px;
+
+}
+
+}
+/*==================================================
+PROGRAMMES PAGE
+==================================================*/
+
+.programmes-page{
+
+    background:#ffffff;
+
+}
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.section-title h2{
+
+    color:var(--primary-color);
+
+    font-size:38px;
+
+    margin-bottom:10px;
+
+}
+
+.section-title p{
+
+    color:var(--secondary-color);
+
+    font-size:20px;
+
+    font-weight:600;
+
+}
+
+/*==============================
+PROGRAMME GRID
+==============================*/
+
+.programme-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.programme-card{
+
+    background:#ffffff;
+
+    border-radius:12px;
+
+    box-shadow:var(--shadow);
+
+    padding:35px;
+
+    border-top:5px solid var(--secondary-color);
+
+    transition:.35s;
+
+}
+
+.programme-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.programme-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:10px;
+
+    font-size:24px;
+
+}
+
+.programme-card h4{
+
+    color:var(--secondary-color);
+
+    margin-bottom:18px;
+
+    font-size:18px;
+
+}
+
+.programme-card p{
+
+    color:#555;
+
+    line-height:1.8;
+
+}
+
+/*==============================
+ADMISSION INFO
+==============================*/
+
+.programme-info{
+
+    background:var(--light);
+
+    text-align:center;
+
+}
+
+.programme-info h2{
+
+    color:var(--secondary-color);
+
+    font-size:30px;
+
+    margin-bottom:10px;
+
+}
+
+.programme-info h3{
+
+    color:var(--primary-color);
+
+    font-size:36px;
+
+    margin-bottom:20px;
+
+}
+
+.programme-info p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    margin-bottom:35px;
+
+}
+
+/*==============================
+FAQ
+==============================*/
+
+.programme-faq{
+
+    background:#ffffff;
+
+}
+
+.faq-card{
+
+    background:var(--light);
+
+    padding:25px;
+
+    margin-bottom:20px;
+
+    border-left:5px solid var(--primary-color);
+
+    border-radius:10px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+
+}
+
+.faq-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:10px;
+
+    font-size:22px;
+
+}
+
+.faq-card p{
+
+    line-height:1.8;
+
+}
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+@media(max-width:992px){
+
+.programme-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.programmes-page{
+
+    padding:55px 0;
+
+}
+
+.section-title h2{
+
+    font-size:28px;
+
+}
+
+.section-title p{
+
+    font-size:17px;
+
+}
+
+.programme-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.programme-card{
+
+    padding:25px;
+
+}
+
+.programme-card h3{
+
+    font-size:21px;
+
+}
+
+.programme-info{
+
+    padding:55px 20px;
+
+}
+
+.programme-info h2{
+
+    font-size:22px;
+
+}
+
+.programme-info h3{
+
+    font-size:28px;
+
+}
+
+.programme-info p{
+
+    font-size:15px;
+
+}
+
+.faq-card{
+
+    padding:20px;
+
+}
+
+.faq-card h3{
+
+    font-size:19px;
+
+}
+
+}
+
+/*==================================================
+LIBRARY PAGE
+==================================================*/
+
+.library-page{
+
+    background:#ffffff;
+
+}
+
+.library-intro{
+
+    max-width:900px;
+
+    margin:0 auto;
+
+    text-align:center;
+
+    line-height:1.9;
+
+    color:#555;
+
+}
+
+/*==============================
+LIBRARY COLLECTIONS
+==============================*/
+
+.library-collections{
+
+    background:var(--light);
+
+}
+
+.collection-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.collection-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:12px;
+
+    box-shadow:var(--shadow);
+
+    border-top:5px solid var(--secondary-color);
+
+    transition:var(--transition);
+
+}
+
+.collection-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.collection-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:10px;
+
+    font-size:23px;
+
+}
+
+.collection-card h4{
+
+    color:var(--secondary-color);
+
+    margin-bottom:15px;
+
+    font-size:18px;
+
+}
+
+.collection-card p{
+
+    color:#555;
+
+    line-height:1.8;
+
+}
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+@media(max-width:992px){
+
+.collection-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.library-page{
+
+    padding:55px 0;
+
+}
+
+.library-intro{
+
+    font-size:15px;
+
+}
+
+.collection-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.collection-card{
+
+    padding:25px;
+
+}
+
+.collection-card h3{
+
+    font-size:21px;
+
+}
+
+.collection-card h4{
+
+    font-size:17px;
+
+}
+
+}
+
+/*==================================================
+PUBLICATIONS PAGE
+==================================================*/
+
+.publications-page{
+
+    background:#ffffff;
+
+}
+
+/*==============================
+PUBLICATION GRID
+==============================*/
+
+.publication-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.publication-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:12px;
+
+    box-shadow:var(--shadow);
+
+    border-top:5px solid var(--secondary-color);
+
+    transition:var(--transition);
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.publication-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.publication-card h3{
+
+    color:var(--primary-color);
+
+    font-size:23px;
+
+    margin-bottom:10px;
+
+}
+
+.publication-card h4{
+
+    color:var(--secondary-color);
+
+    font-size:18px;
+
+    margin-bottom:18px;
+
+}
+
+.publication-card p{
+
+    color:#555;
+
+    line-height:1.8;
+
+    flex:1;
+
+}
+
+.publication-btn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    color:var(--primary-color);
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.publication-btn:hover{
+
+    color:var(--secondary-color);
+
+}
+
+/*==============================
+DOWNLOAD SECTION
+==============================*/
+
+.publication-download{
+
+    background:var(--light);
+
+    text-align:center;
+
+}
+
+.publication-download h2{
+
+    color:var(--secondary-color);
+
+    font-size:30px;
+
+    margin-bottom:10px;
+
+}
+
+.publication-download h3{
+
+    color:var(--primary-color);
+
+    font-size:36px;
+
+    margin-bottom:20px;
+
+}
+
+.publication-download p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    margin-bottom:35px;
+
+    line-height:1.8;
+
+}
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+@media(max-width:992px){
+
+.publication-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.publications-page{
+
+    padding:55px 0;
+
+}
+
+.publication-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.publication-card{
+
+    padding:25px;
+
+}
+
+.publication-card h3{
+
+    font-size:21px;
+
+}
+
+.publication-card h4{
+
+    font-size:17px;
+
+}
+
+.publication-download{
+
+    padding:55px 20px;
+
+}
+
+.publication-download h2{
+
+    font-size:22px;
+
+}
+
+.publication-download h3{
+
+    font-size:28px;
+
+}
+
+.publication-download p{
+
+    font-size:15px;
+
+}
+
+}
+
+/*==================================================
+ADMISSIONS PAGE
+==================================================*/
+
+.admissions-page{
+
+    background:#ffffff;
+
+}
+
+.admission-intro{
+
+    max-width:900px;
+
+    margin:0 auto;
+
+    text-align:center;
+
+    color:#555;
+
+    line-height:1.9;
+
+}
+
+/*=========================================
+ADMISSION REQUIREMENTS
+=========================================*/
+
+.requirements{
+
+    background:var(--light);
+
+}
+
+.requirement-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+
+}
+
+.requirement-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:var(--shadow);
+
+    border-left:5px solid var(--secondary-color);
+
+    transition:var(--transition);
+
+}
+
+.requirement-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.requirement-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:15px;
+
+    font-size:22px;
+
+}
+
+.requirement-card p{
+
+    color:#555;
+
+    line-height:1.8;
+
+}
+
+/*=========================================
+ADMISSION PROCESS
+=========================================*/
+
+.admission-process{
+
+    background:#ffffff;
+
+}
+
+.process-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.process-card{
+
+    background:var(--light);
+
+    text-align:center;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:var(--shadow);
+
+    border-top:5px solid var(--primary-color);
+
+    transition:var(--transition);
+
+}
+
+.process-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.process-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:15px;
+
+    font-size:24px;
+
+}
+
+.process-card p{
+
+    line-height:1.8;
+
+    color:#555;
+
+}
+
+/*=========================================
+FEES
+=========================================*/
+
+.fees{
+
+    background:var(--light);
+
+}
+
+.fee-card{
+
+    max-width:650px;
+
+    margin:auto;
+
+    text-align:center;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:15px;
+
+    box-shadow:var(--shadow);
+
+    border-top:6px solid var(--secondary-color);
+
+}
+
+.fee-card h3{
+
+    color:var(--primary-color);
+
+    font-size:30px;
+
+    margin-bottom:20px;
+
+}
+
+.fee-card h1{
+
+    color:var(--secondary-color);
+
+    font-size:52px;
+
+    margin-bottom:20px;
+
+}
+
+.fee-card p{
+
+    color:#555;
+
+    line-height:1.9;
+
+}
+
+/*=========================================
+RESPONSIVE
+=========================================*/
+
+@media(max-width:992px){
+
+.requirement-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.process-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.admissions-page{
+
+    padding:55px 0;
+
+}
+
+.admission-intro{
+
+    font-size:15px;
+
+}
+
+.requirement-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.process-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.requirement-card{
+
+    padding:25px;
+
+}
+
+.process-card{
+
+    padding:25px;
+
+}
+
+.process-card h3{
+
+    font-size:20px;
+
+}
+
+.fee-card{
+
+    padding:30px 20px;
+
+}
+
+.fee-card h3{
+
+    font-size:24px;
+
+}
+
+.fee-card h1{
+
+    font-size:38px;
+
+}
+
+}
+
+/*==================================================
+CONTACT PAGE
+==================================================*/
+
+.contact-page{
+
+    background:#ffffff;
+
+}
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.contact-card{
+
+    background:var(--light);
+
+    padding:35px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    border-top:5px solid var(--secondary-color);
+
+    transition:var(--transition);
+
+}
+
+.contact-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.contact-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:18px;
+
+    font-size:24px;
+
+}
+
+.contact-card p{
+
+    color:#555;
+
+    line-height:1.9;
+
+}
+
+/*=========================================
+CONTACT FORM
+=========================================*/
+
+.contact-form-section{
+
+    background:var(--light);
+
+}
+
+.contact-page-form{
+
+    max-width:750px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.contact-page-form input,
+
+.contact-page-form textarea{
+
+    width:100%;
+
+    padding:16px;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.contact-page-form textarea{
+
+    height:180px;
+
+    resize:vertical;
+
+}
+
+.contact-page-form input:focus,
+
+.contact-page-form textarea:focus{
+
+    border-color:var(--secondary-color);
+
+    outline:none;
+
+    box-shadow:0 0 10px rgba(212,175,55,.15);
+
+}
+
+.contact-page-form button{
+
+    align-self:center;
+
+    min-width:220px;
+
+}
+
+/*=========================================
+RESPONSIVE
+=========================================*/
+
+@media(max-width:992px){
+
+.contact-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-page{
+
+    padding:55px 0;
+
+}
+
+.contact-card{
+
+    padding:25px;
+
+}
+
+.contact-card h3{
+
+    font-size:21px;
+
+}
+
+.contact-page-form{
+
+    gap:15px;
+
+}
+
+.contact-page-form input,
+
+.contact-page-form textarea{
+
+    font-size:15px;
+
+    padding:14px;
+
+}
+
+.contact-page-form button{
+
+    width:100%;
+
+}
+
+}
+
+/*==================================================
+PORTAL PAGE
+==================================================*/
+
+.portal-login{
+
+    background:var(--light);
+
+}
+
+.portal-box{
+
+    max-width:550px;
+
+    margin:auto;
+
+    background:#ffffff;
+
+    padding:45px;
+
+    border-radius:15px;
+
+    box-shadow:var(--shadow);
+
+    border-top:6px solid var(--secondary-color);
+
+}
+
+.portal-box h2{
+
+    color:var(--primary-color);
+
+    text-align:center;
+
+    font-size:34px;
+
+    margin-bottom:10px;
+
+}
+
+.portal-box p{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-bottom:30px;
+
+    line-height:1.7;
+
+}
+
+.form-group{
+
+    margin-bottom:20px;
+
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:var(--primary-color);
+
+}
+
+.form-group input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #dcdcdc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    transition:0.3s;
+
+}
+
+.form-group input:focus{
+
+    outline:none;
+
+    border-color:var(--secondary-color);
+
+    box-shadow:0 0 10px rgba(212,175,55,.15);
+
+}
+
+.login-btn{
+
+    width:100%;
+
+    margin-top:10px;
+
+}
+
+.portal-help{
+
+    margin-top:30px;
+
+    padding-top:20px;
+
+    border-top:1px solid #eeeeee;
+
+}
+
+.portal-help p{
+
+    margin:0;
+
+    font-size:14px;
+
+    color:#777;
+
+}
+
+/*=========================================
+RESPONSIVE
+=========================================*/
+
+@media(max-width:768px){
+
+.portal-login{
+
+    padding:55px 20px;
+
+}
+
+.portal-box{
+
+    padding:30px 20px;
+
+}
+
+.portal-box h2{
+
+    font-size:28px;
+
+}
+
+.portal-box p{
+
+    font-size:15px;
+
+}
+
+.form-group input{
+
+    padding:14px;
+
+    font-size:15px;
+
+}
+
+}
+
+.form-card{
+
+    max-width:700px;
+
+    margin:auto;
+
+    background:#ffffff;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 5px 25px rgba(0,0,0,.08);
+
+}
+
+.form-group{
+
+    margin-bottom:25px;
+
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-weight:600;
+
+}
+
+.form-group input,
+.form-group select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #dddddd;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+}
+
+@media(max-width:768px){
+
+    .form-card{
+
+        padding:25px;
+
+    }
+
+}
