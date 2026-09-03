@@ -6,7 +6,7 @@ The website provides a digital platform for the institute to present its educati
 
 ---
 
-## 🌐 Project Overview
+##  Overview
 
 The **Al-Maymun Islamic Institute Website** was designed to establish a professional online presence for the institute and make its educational and Islamic resources more accessible to the public.
 
@@ -16,59 +16,59 @@ The website focuses on providing a clean, accessible, and user-friendly experien
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-- 🏠 Professional Home Page
-- 📖 About the Institute
-- 🎓 Educational Programs
-- 📚 Digital Library
-- 🎙️ Islamic Lectures
-- 📝 Publications
-- 🌐 Online Portal
-- 📝 Student Registration
-- 📞 Contact Information
-- 👨‍💻 About the Developer
-- 📱 Responsive Design
-- 🎨 Islamic-inspired visual design
-- 🧭 Easy navigation between website sections
+-  Professional Home Page
+-  About the Institute
+-  Educational Programs
+-  Digital Library
+-  Islamic Lectures
+-  Publications
+-  Online Portal
+-  Student Registration
+-  Contact Information
+-  About the Developer
+-  Responsive Design
+-  Islamic-inspired visual design
+-  Easy navigation between website sections
 
 ---
 
-## 📄 Website Pages
+##  Website Pages
 
-### 🏠 Home
+###  Home
 
 Introduces visitors to Al-Maymun Islamic Institute and provides quick access to the main areas of the website.
 
-### 🕌 About
+###  About
 
 Provides information about the institute, its mission, values, and educational vision.
 
-### 🎓 Programs
+###  Programs
 
 Showcases the educational programs and learning opportunities available through the institute.
 
-### 📚 Library
+###  Library
 
 Provides access to Islamic educational and learning resources.
 
-### 🎙️ Lectures
+###  Lectures
 
 A dedicated section for Islamic lectures and educational content.
 
-### 📝 Publications
+###  Publications
 
 Presents publications and written educational materials associated with the institute.
 
-### 🌐 Portal
+### Portal
 
 Provides a dedicated area for accessing institute-related digital services.
 
-### 📝 Register
+###  Register
 
 Allows interested students or visitors to access registration information and begin the registration process.
 
-### 📞 Contact Us
+###  Contact Us
 
 Provides visitors with ways to contact and communicate with the institute.
 
@@ -78,7 +78,7 @@ Provides information about the developer responsible for designing and developin
 
 ---
 
-## 🎨 Design & Visual Identity
+##  Design & Visual Identity
 
 The website uses a visual style inspired by Islamic educational institutions.
 
@@ -93,7 +93,7 @@ The design aims to create a professional, calm, and welcoming digital environmen
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 ### Frontend
 
@@ -109,7 +109,7 @@ The design aims to create a professional, calm, and welcoming digital environmen
 
 ---
 
-## 🏗️ Website Structure
+##  Website Structure
 
 ```text
 Al-Maymun Islamic Institute
