@@ -2,9 +2,6 @@ from extensions import db
 from flask_login import UserMixin
 
 
-# =====================================
-# USERS
-# =====================================
 
 class User(UserMixin, db.Model):
     __tablename__ = "users"
@@ -50,10 +47,6 @@ class User(UserMixin, db.Model):
         ]
 
 
-# =====================================
-# ROLES
-# =====================================
-
 class Role(db.Model):
     __tablename__ = "roles"
 
@@ -69,9 +62,7 @@ class Role(db.Model):
     )
 
 
-# =====================================
-# USER ROLES
-# =====================================
+
 
 class UserRole(db.Model):
     __tablename__ = "user_roles"
@@ -97,9 +88,6 @@ class UserRole(db.Model):
         "Role",
         backref="user_roles"
     )
-# =====================================
-# ADMISSIONS
-# =====================================
 
 class Admission(db.Model):
     __tablename__ = "admissions"
@@ -141,9 +129,6 @@ class Admission(db.Model):
     password = db.Column(
     db.String(100)
     )
-# =====================================
-# PROGRAMS
-# =====================================
 
 class Program(db.Model):
     __tablename__ = "programs"
@@ -174,9 +159,7 @@ class Program(db.Model):
         default="Active"
     )     
 
-# =====================================
-# LIBRARY
-# =====================================
+# 
 class LibraryBook(db.Model):
     __tablename__ = "library_books"
 
