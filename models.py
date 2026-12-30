@@ -333,12 +333,13 @@ class Setting(db.Model):
     default="default-avatar.png"
 )
 
-dark_mode = db.Column(
-    db.Boolean,
-    default=False
-)
+ 
+    dark_mode = db.Column(
+        db.Boolean,
+        default=False
+    )
 
-email_notifications = db.Column(
-    db.Boolean,
-    default=True
-)
+    email_notifications = db.Column(
+        db.Boolean,
+        default=True
+    )
