@@ -1,3 +1,5 @@
+from functools import wraps
+from flask import abort
 from flask_login import (
     login_required,
     current_user
@@ -30,10 +32,21 @@ lecturer = Blueprint(
 )
 
 
+def lecturer_required(view):
+    @wraps(view)
+    @lecturer_required
+    def wrapped(*args, **kwargs):
+        if "lecturer" not in current_user.role_names:
+            abort(403)
+        return view(*args, **kwargs)
+
+    return wrapped
+
+
 @lecturer.route(
     "/lecturer/dashboard"
 )
-@login_required
+@lecturer_required
 def dashboard():
 
     students = (
@@ -68,7 +81,7 @@ def dashboard():
     )
 
 @lecturer.route("/lecturer/profile")
-@login_required
+@lecturer_required
 def profile():
 
     return render_template(
@@ -76,7 +89,7 @@ def profile():
     )    
 
 @lecturer.route("/lecturer/students")
-@login_required
+@lecturer_required
 def students():
 
     students = (
@@ -95,7 +108,7 @@ def students():
     )    
 
 @lecturer.route("/lecturer/publications")
-@login_required
+@lecturer_required
 def publications():
 
     publications = Publication.query.all()
@@ -106,7 +119,7 @@ def publications():
     )    
 
 @lecturer.route("/lecturer/messages")
-@login_required
+@lecturer_required
 def messages():
 
     return render_template(
@@ -117,7 +130,7 @@ def messages():
     "/lecturer/settings",
     methods=["GET", "POST"]
 )
-@login_required
+@lecturer_required
 def settings():
 
     user = current_user
