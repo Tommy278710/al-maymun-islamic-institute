@@ -1,3 +1,5 @@
+import os
+
 from flask import Flask
 
 from config import Config
@@ -5,11 +7,11 @@ from extensions import db, login_manager
 
 from models import User
 
-from routes.website import website
-from routes.auth import auth
-from routes.admin import admin
-from routes.lecturer import lecturer
-from routes.student import student
+from website import website
+from auth import auth
+from admin import admin
+from lecturer import lecturer
+from student import student
 
 
 app = Flask(__name__)
@@ -37,4 +39,4 @@ if __name__ == "__main__":
         db.create_all()
 
     print(app.url_map)
-    app.run(debug=True)
+    app.run(debug=os.environ.get("FLASK_DEBUG", "False").lower() == "true")
