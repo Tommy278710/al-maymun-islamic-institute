@@ -46,9 +46,7 @@ admin = Blueprint(
 )
 
 
-# =====================================
 # DASHBOARD
-# =====================================
 
 @admin.route("/admin/dashboard")
 @login_required
@@ -86,9 +84,7 @@ def dashboard():
     )
 
 
-# =====================================
 # USERS
-# =====================================
 
 @admin.route("/admin/users")
 @login_required
@@ -249,9 +245,7 @@ def toggle_user(user_id):
     )
 
 
-# =====================================
 # ADMISSIONS
-# =====================================
 
 @admin.route("/admin/admissions")
 @login_required
@@ -361,9 +355,7 @@ def reject_admission(admission_id):
         "/admin/admissions"
     )
 
-# =====================================
 # PROGRAMS
-# =====================================
 
 @admin.route("/admin/programs")
 @login_required
@@ -469,9 +461,7 @@ def toggle_program(program_id):
     return redirect(
         "/admin/programs"
     )    
-# =====================================
 # LIBRARY
-# =====================================
 
 @admin.route("/admin/library")
 @login_required
