@@ -1,5 +1,9 @@
 import os
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 from flask import Flask
 
 from config import Config
@@ -34,9 +38,17 @@ app.register_blueprint(lecturer)
 app.register_blueprint(student)
 
 
-if __name__ == "__main__":
+@app.cli.command("init-db")
+def init_db():
+    """Create database tables for a new installation."""
     with app.app_context():
         db.create_all()
+    print("Database tables created.")
 
-    print(app.url_map)
-    app.run(debug=os.environ.get("FLASK_DEBUG", "False").lower() == "true")
+
+if __name__ == "__main__":
+    app.run(
+        host="127.0.0.1",
+        port=int(os.environ.get("PORT", "5000")),
+        debug=os.environ.get("FLASK_DEBUG", "False").lower() == "true",
+    )
