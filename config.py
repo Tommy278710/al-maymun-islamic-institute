@@ -3,7 +3,10 @@ import os
 
 class Config:
 
-    SECRET_KEY = "almaymun-secret-key"
+    SECRET_KEY = os.environ.get("SECRET_KEY")
+
+    if not SECRET_KEY:
+        raise RuntimeError("Set SECRET_KEY in the environment before starting the application.")
 
     BASE_DIR = os.path.abspath(
         os.path.dirname(__file__)
