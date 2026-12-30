@@ -329,9 +329,9 @@ class Setting(db.Model):
     )    
 
     profile_image = db.Column(
-    db.String(200),
-    default="default-avatar.png"
-)
+        db.String(200),
+        default="default-avatar.png"
+    )
 
  
     dark_mode = db.Column(
