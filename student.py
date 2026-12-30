@@ -1,3 +1,5 @@
+from functools import wraps
+from flask import abort
 from models import Notification
 from flask_login import current_user
 from extensions import db
@@ -22,10 +24,21 @@ student = Blueprint(
 )
 
 
+def student_required(view):
+    @wraps(view)
+    @student_required
+    def wrapped(*args, **kwargs):
+        if "student" not in current_user.role_names:
+            abort(403)
+        return view(*args, **kwargs)
+
+    return wrapped
+
+
 @student.route(
     "/student/dashboard"
 )
-@login_required
+@student_required
 def dashboard():
 
     return render_template(
@@ -36,7 +49,7 @@ def dashboard():
 @student.route(
     "/student/profile"
 )
-@login_required
+@student_required
 def profile():
 
     return render_template(
@@ -47,7 +60,7 @@ def profile():
 @student.route(
     "/student/payments"
 )
-@login_required
+@student_required
 def payments():
 
     return render_template(
@@ -58,7 +71,7 @@ def payments():
 @student.route(
     "/student/library"
 )
-@login_required
+@student_required
 def library():
 
     # Temporary check
@@ -81,7 +94,7 @@ def library():
 @student.route(
     "/student/payments/pay"
 )
-@login_required
+@student_required
 def make_payment():
 
     return render_template(
@@ -92,7 +105,7 @@ def make_payment():
 @student.route(
     "/student/notifications"
 )
-@login_required
+@student_required
 def notifications():
 
     notifications = (
@@ -111,7 +124,7 @@ def notifications():
     "/student/settings",
     methods=["GET", "POST"]
 )
-@login_required
+@student_required
 def settings():
 
     if request.method == "POST":
@@ -150,7 +163,7 @@ def settings():
     "/student/change-username",
     methods=["POST"]
 )
-@login_required
+@student_required
 def change_username():
 
     username = request.form.get(
@@ -185,7 +198,7 @@ def change_username():
     "/student/change-password",
     methods=["POST"]
 )
-@login_required
+@student_required
 def change_password():
 
     old_password = request.form.get(
