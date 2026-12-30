@@ -49,7 +49,7 @@ admin = Blueprint(
 # DASHBOARD
 
 @admin.route("/admin/dashboard")
-@login_required
+@admin_required
 def dashboard():
 
     total_users = User.query.count()
@@ -87,7 +87,7 @@ def dashboard():
 # USERS
 
 @admin.route("/admin/users")
-@login_required
+@admin_required
 def users():
 
     users = User.query.all()
@@ -102,7 +102,7 @@ def users():
     "/admin/users/add",
     methods=["GET", "POST"]
 )
-@login_required
+@admin_required
 def add_user():
 
     if request.method == "POST":
@@ -190,7 +190,7 @@ def add_user():
 @admin.route(
     "/admin/users/delete/<int:user_id>"
 )
-@login_required
+@admin_required
 def delete_user(user_id):
 
     user = User.query.get_or_404(
@@ -222,7 +222,7 @@ def delete_user(user_id):
 @admin.route(
     "/admin/users/toggle/<int:user_id>"
 )
-@login_required
+@admin_required
 def toggle_user(user_id):
 
     user = User.query.get_or_404(
@@ -248,7 +248,7 @@ def toggle_user(user_id):
 # ADMISSIONS
 
 @admin.route("/admin/admissions")
-@login_required
+@admin_required
 def admissions():
 
     admissions = Admission.query.all()
@@ -262,7 +262,7 @@ def admissions():
 @admin.route(
     "/admin/admissions/approve/<int:admission_id>"
 )
-@login_required
+@admin_required
 def approve_admission(admission_id):
 
     admission = Admission.query.get_or_404(
@@ -336,7 +336,7 @@ def approve_admission(admission_id):
 @admin.route(
     "/admin/admissions/reject/<int:admission_id>"
 )
-@login_required
+@admin_required
 def reject_admission(admission_id):
 
     admission = Admission.query.get_or_404(
@@ -358,7 +358,7 @@ def reject_admission(admission_id):
 # PROGRAMS
 
 @admin.route("/admin/programs")
-@login_required
+@admin_required
 def programs():
 
     programs = Program.query.all()
@@ -373,7 +373,7 @@ def programs():
     "/admin/programs/add",
     methods=["GET", "POST"]
 )
-@login_required
+@admin_required
 def add_program():
 
     if request.method == "POST":
@@ -402,14 +402,14 @@ def add_program():
         "admin/add_program.html"
     )
 @admin.route("/admin/programmes")
-@login_required
+@admin_required
 def programmes_redirect():
 
     return redirect(
         "/admin/programs"
     )
 @admin.route("/admin/libary")
-@login_required
+@admin_required
 def libary_redirect():
 
     return redirect(
@@ -418,7 +418,7 @@ def libary_redirect():
 @admin.route(
     "/admin/programs/delete/<int:program_id>"
 )
-@login_required
+@admin_required
 def delete_program(program_id):
 
     program = Program.query.get_or_404(
@@ -440,7 +440,7 @@ def delete_program(program_id):
 @admin.route(
     "/admin/programs/toggle/<int:program_id>"
 )
-@login_required
+@admin_required
 def toggle_program(program_id):
 
     program = Program.query.get_or_404(
@@ -464,7 +464,7 @@ def toggle_program(program_id):
 # LIBRARY
 
 @admin.route("/admin/library")
-@login_required
+@admin_required
 def library():
 
     books = LibraryBook.query.all()
@@ -479,7 +479,7 @@ def library():
     "/admin/library/add",
     methods=["GET", "POST"]
 )
-@login_required
+@admin_required
 def add_book():
 
     if request.method == "POST":
@@ -540,7 +540,7 @@ def add_book():
 @admin.route(
     "/admin/library/delete/<int:book_id>"
 )
-@login_required
+@admin_required
 def delete_book(book_id):
 
     book = LibraryBook.query.get_or_404(
@@ -562,7 +562,7 @@ def delete_book(book_id):
 @admin.route(
     "/admin/library/toggle/<int:book_id>"
 )
-@login_required
+@admin_required
 def toggle_book(book_id):
 
     book = LibraryBook.query.get_or_404(
@@ -589,7 +589,7 @@ def toggle_book(book_id):
     "/admin/library/edit/<int:book_id>",
     methods=["GET", "POST"]
 )
-@login_required
+@admin_required
 def edit_book(book_id):
 
     book = LibraryBook.query.get_or_404(
@@ -630,7 +630,7 @@ def edit_book(book_id):
     )
 
 @admin.route("/admin/payments")
-@login_required
+@admin_required
 def payments():
 
     payments = Payment.query.all()
@@ -643,7 +643,7 @@ def payments():
 @admin.route(
     "/admin/payments/approve/<int:payment_id>"
 )
-@login_required
+@admin_required
 def approve_payment(payment_id):
 
     payment = Payment.query.get_or_404(
@@ -665,7 +665,7 @@ def approve_payment(payment_id):
 @admin.route(
     "/admin/payments/reject/<int:payment_id>"
 )
-@login_required
+@admin_required
 def reject_payment(payment_id):
 
     payment = Payment.query.get_or_404(
@@ -685,7 +685,7 @@ def reject_payment(payment_id):
     )      
 
 @admin.route("/admin/students")
-@login_required
+@admin_required
 def students():
 
     students = User.query.join(
@@ -702,7 +702,7 @@ def students():
     )
 
 @admin.route("/admin/lecturers")
-@login_required
+@admin_required
 def lecturers():
 
     lecturers = User.query.join(
@@ -719,7 +719,7 @@ def lecturers():
     )    
 
 @admin.route("/admin/administrators")
-@login_required
+@admin_required
 def administrators():
 
     administrators = User.query.join(
@@ -736,7 +736,7 @@ def administrators():
     )    
 
 @admin.route("/admin/publications")
-@login_required
+@admin_required
 def publications():
 
     publications = Publication.query.all()
@@ -750,7 +750,7 @@ def publications():
     "/admin/publications/add",
     methods=["GET", "POST"]
 )
-@login_required
+@admin_required
 def add_publication():
 
     if request.method == "POST":
@@ -805,7 +805,7 @@ def add_publication():
     )    
 
 @admin.route("/admin/reports")
-@login_required
+@admin_required
 def reports():
 
     total_users = User.query.count()
@@ -845,7 +845,7 @@ def reports():
     "/admin/settings",
     methods=["GET","POST"]
 )
-@login_required
+@admin_required
 def settings():
 
     setting = Setting.query.first()
