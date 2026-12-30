@@ -24,7 +24,6 @@ from flask import (
     redirect,
     flash
 )
-from flask_login import login_required
 
 lecturer = Blueprint(
     "lecturer",
@@ -34,7 +33,7 @@ lecturer = Blueprint(
 
 def lecturer_required(view):
     @wraps(view)
-    @lecturer_required
+    @login_required
     def wrapped(*args, **kwargs):
         if "lecturer" not in current_user.role_names:
             abort(403)
