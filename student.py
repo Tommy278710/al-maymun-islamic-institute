@@ -26,7 +26,7 @@ student = Blueprint(
 
 def student_required(view):
     @wraps(view)
-    @student_required
+    @login_required
     def wrapped(*args, **kwargs):
         if "student" not in current_user.role_names:
             abort(403)
