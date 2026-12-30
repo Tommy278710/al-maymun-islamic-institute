@@ -2,6 +2,10 @@
 
 A Flask website developed for Al-Maymun Islamic Institute. The interface uses an emerald green and gold colour scheme and includes Arabic and English navigation.
 
+## Homepage Preview
+
+![Al-Maymun Islamic Institute homepage](images/home-page.png)
+
 ## Website Sections
 
 - Home
