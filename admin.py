@@ -49,6 +49,17 @@ admin = Blueprint(
 )
 
 
+def admin_required(view):
+    @wraps(view)
+    @login_required
+    def wrapped(*args, **kwargs):
+        if "admin" not in current_user.role_names:
+            abort(403)
+        return view(*args, **kwargs)
+
+    return wrapped
+
+
 # DASHBOARD
 
 @admin.route("/admin/dashboard")
